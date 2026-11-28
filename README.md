@@ -84,14 +84,14 @@
 
 ## 📋What I'm Working On
 <!--START_SECTION:activity-->
-1. ❌ Closed PR in a private repository
-2. 🔀 Merged PR in a private repository
-3. 📥 Opened PR in a private repository
-4. 🗣 Commented on PR in a private repository
-5. 🔀 Merged PR in a private repository
-6. 👤 Assigned PR in a private repository
-7. 📥 Opened PR in a private repository
-8. ❌ Closed PR in a private repository
+1. 🔀 Merged PR in a private repository
+2. 📥 Opened PR in a private repository
+3. ❌ Closed PR in a private repository
+4. 🔀 Merged PR in a private repository
+5. 📥 Opened PR in a private repository
+6. 🗣 Commented on PR in a private repository
+7. 🔀 Merged PR in a private repository
+8. 👤 Assigned PR in a private repository
 9. 📥 Opened PR in a private repository
 10. ❌ Closed PR in a private repository
 <!--END_SECTION:activity-->
