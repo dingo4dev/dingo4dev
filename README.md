@@ -84,16 +84,16 @@
 
 ## 📋What I'm Working On
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR in a private repository
-2. 👤 Unassigned PR in a private repository
-3. 👤 Assigned PR in a private repository
-4. 📥 Opened PR in a private repository
-5. 🔀 Merged PR in a private repository
-6. 👤 Assigned PR in a private repository
-7. 📥 Opened PR in a private repository
-8. 🔀 Merged PR in a private repository
-9. 👤 Assigned PR in a private repository
-10. 📥 Opened PR in a private repository
+1. 🏷️ Added a label to issue #1941 in [duckdb/duckdb-iceberg](https://github.com/duckdb/duckdb-iceberg/issues/1941)
+2. 🆕 Opened issue #1941 in [duckdb/duckdb-iceberg](https://github.com/duckdb/duckdb-iceberg/issues/1941)
+3. 🔀 Merged PR in a private repository
+4. 👤 Unassigned PR in a private repository
+5. 👤 Assigned PR in a private repository
+6. 📥 Opened PR in a private repository
+7. 🔀 Merged PR in a private repository
+8. 👤 Assigned PR in a private repository
+9. 📥 Opened PR in a private repository
+10. 🔀 Merged PR in a private repository
 <!--END_SECTION:activity-->
 
 ![GitHub PR Stats](https://pr-stats.devhk.dev/api/github-pr-stats?username=dingo4dev&theme=dark&status=merged%2Copen&min_stars=10&limit=20&sort=status%2Cstars_desc%2Ccreated_date_desc&stats=all&fields=repo%2Cstars%2Cpr_title%2Cpr_number%2Cstatus%2Ccreated_date%2Cmerged_date&mode=pr-list)
