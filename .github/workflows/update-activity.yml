@@ -19,6 +19,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.TOKEN }} # Ensure this matches the secret name in repository settings
           IGNORE_EVENTS: '["PullRequestEvent.closed","PullRequestEvent.reopened","PullRequestEvent.assigned","PushEvent","DeleteEvent","StarEvent","PublicEvent","WatchEvent","RepositoryEvent","GollumEvent","ForkEvent","CreateEvent"]'
           HIDE_DETAILS_ON_PRIVATE_REPOS: true
+          HIDE_PRIVATE_REPO_ACTIVITY: true
           EVENT_EMOJI_MAP: |
             PushEvent: "🚀"
             CreateEvent: "✨"
