@@ -84,16 +84,16 @@
 
 ## 📋What I'm Working On
 <!--START_SECTION:activity-->
-1. 📥 Opened PR #30403 in [duckdb/duckdb](https://github.com/duckdb/duckdb/pull/30403)
-2. 🏷️ Added a label to issue #1941 in [duckdb/duckdb-iceberg](https://github.com/duckdb/duckdb-iceberg/issues/1941)
-3. 🆕 Opened issue #1941 in [duckdb/duckdb-iceberg](https://github.com/duckdb/duckdb-iceberg/issues/1941)
-4. 🔀 Merged PR in a private repository
-5. 👤 Unassigned PR in a private repository
-6. 👤 Assigned PR in a private repository
-7. 📥 Opened PR in a private repository
-8. 🔀 Merged PR in a private repository
-9. 👤 Assigned PR in a private repository
-10. 📥 Opened PR in a private repository
+1. 🗣 Commented on PR #1920 in [duckdb/duckdb-iceberg](https://github.com/duckdb/duckdb-iceberg/issues/1920#issuecomment-7756967193)
+2. 🗣 Commented on PR #30403 in [duckdb/duckdb](https://github.com/duckdb/duckdb/issues/30403#issuecomment-7756886645)
+3. ❌ Closed PR #30403 in [duckdb/duckdb](https://github.com/duckdb/duckdb/pull/30403)
+4. 📥 Opened PR #30403 in [duckdb/duckdb](https://github.com/duckdb/duckdb/pull/30403)
+5. 🏷️ Added a label to issue #1941 in [duckdb/duckdb-iceberg](https://github.com/duckdb/duckdb-iceberg/issues/1941)
+6. 🆕 Opened issue #1941 in [duckdb/duckdb-iceberg](https://github.com/duckdb/duckdb-iceberg/issues/1941)
+7. 🗣 Commented on a review of PR #78203 in [apache/airflow](https://github.com/apache/airflow/pull/78203#pullrequestreviewcomment-4826602776)
+8. 🔎 Created PR #78203 in [apache/airflow](https://github.com/apache/airflow/pull/78203#pullrequestreview-6222857221)
+9. 📥 Opened PR #78203 in [apache/airflow](https://github.com/apache/airflow/pull/78203)
+10. 🏷️ Added a label to issue #78202 in [apache/airflow](https://github.com/apache/airflow/issues/78202)
 <!--END_SECTION:activity-->
 
 ![GitHub PR Stats](https://pr-stats.devhk.dev/api/github-pr-stats?username=dingo4dev&theme=dark&status=merged%2Copen&min_stars=10&limit=20&sort=status%2Cstars_desc%2Ccreated_date_desc&stats=all&fields=repo%2Cstars%2Cpr_title%2Cpr_number%2Cstatus%2Ccreated_date%2Cmerged_date&mode=pr-list)
